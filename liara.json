@@ -1,0 +1,7 @@
+{
+    "app" : "tradetrainglobal",
+    "disks" : [{
+        "name" : "my-disk",
+        "mountTo" : "/app/public/media"
+    }]
+}
